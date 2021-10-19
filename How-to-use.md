@@ -1,4 +1,4 @@
-**Note:** This is experimental and not packaged as a plugin/mod would normally be. Tested with **BeamNG.drive v0.23.5.2** and **BeamMP v4.1.1**.
+**Note:** This is experimental and not packaged as a plugin/mod would normally be. Tested with **BeamNG.drive v0.23.5.2**, **BeamMP v4.1.2**, and **BeamMP Server v2.3.3**.
 
 # Server Plugin
 
