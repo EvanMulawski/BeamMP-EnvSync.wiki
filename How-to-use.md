@@ -24,6 +24,16 @@ Any settings not specified will revert to a default value.
 }
 ```
 
+Setting|Description
+-|-
+`syncRate`|Approximate number of times per minute the server should send the current environment data to all clients.
+`timeOfDay.dayLengthRealTimeSeconds`|The length of an in-game day in real-world seconds. **Note:** The in-game time scales affect the actual real-world length of the day.
+`timeOfDay.serverWorldStartTime`|The game clock time the server should start with (equivalent to the in-game time slider time, `"12:00"` is noon and `"00:00"` is midnight).
+`timeOfDay.daytimeScale`|The factor at which the day progresses during the daytime.
+`timeOfDay.nighttimeScale`|The factor at which the day progresses during the nighttime.
+`timeOfDay.azimuth`|TBD
+`timeOfDay.fixed`|If `false`, this will "play" the time settings ("run the clock"). If `true`, the server will always return the time it started with.
+
 # Client Mod
 
 1. Compress (ZIP) the contents of [client/BeamMP.EnvSync](https://github.com/EvanMulawski/BeamMP.EnvSync/tree/main/src/client/BeamMP.EnvSync). ⚠️ Windows built-in command-line compression tools (PowerShell's `Compress-Archive` and `System.IO.Compression.ZipFile`) do not appear to work (BeamMP client mod manager will fail to initialize the mod) - use `tar` (now ships with Windows 10) or via the Windows Explorer UI (Send to > Compressed (zipped) Folder).
