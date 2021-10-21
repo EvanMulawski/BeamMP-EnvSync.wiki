@@ -37,6 +37,7 @@ Setting|Description
 ## Required Lua Modules
 
 - [rxi/json.lua](https://github.com/rxi/json.lua)
+  - `<BeamMP-Server-Root>/lua/json.lua`
 
 # Client Mod
 
