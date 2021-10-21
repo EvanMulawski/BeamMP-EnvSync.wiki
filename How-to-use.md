@@ -20,7 +20,7 @@ Any settings not specified will revert to a default value.
         "azimuth": 0,
         "fixed": false
     },
-    "syncRate": 30
+    "syncRate": 2
 }
 ```
 
