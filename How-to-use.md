@@ -3,8 +3,8 @@
 # Server Plugin
 
 1. Copy the contents of [server](https://github.com/EvanMulawski/BeamMP.EnvSync/tree/main/src/server) to `<BeamMP-Server-Root>/Resources/Server`.
-2. Place required Lua modules in `<BeamMP-Server-Root>/lua`.
-3. Create an `envsync.json` file in `<BeamMP-Server-Root>` for configuration. Edit these settings as you see fit.
+2. Place required Lua modules in `<BeamMP-Server-Root>/lua`. Required Lua modules are listed below.
+3. Create an `envsync.json` file in `<BeamMP-Server-Root>` for configuration. The settings are explained below.
 
 ## envsync.json
 
