@@ -3,6 +3,7 @@
 # Server Plugin
 
 1. Copy the contents of [server](https://github.com/EvanMulawski/BeamMP.EnvSync/tree/main/src/server) to `<BeamMP-Server-Root>/Resources/Server`.
+2. Place any required Lua modules in `<BeamMP-Server-Root>/lua`.
 
 # Client Mod
 
