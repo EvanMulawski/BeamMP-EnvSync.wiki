@@ -32,7 +32,7 @@ Setting|Description
 `timeOfDay.daytimeScale`|The factor at which the day progresses during the daytime.
 `timeOfDay.nighttimeScale`|The factor at which the day progresses during the nighttime.
 `timeOfDay.azimuth`|TBD
-`timeOfDay.fixed`|If `false`, this will "play" the time settings ("run the clock"). If `true`, the server will always return the time it started with.
+`timeOfDay.fixed`|If `false`, this will "play" the time settings ("run the clock"). If `true`, the server will always sync the time it started with (the time will not change).
 
 # Client Mod
 
