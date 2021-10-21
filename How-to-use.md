@@ -26,7 +26,7 @@ Any settings not specified will revert to a default value.
 
 Setting|Description
 -|-
-`syncRate`|Approximate number of times per minute the server should send the current environment data to all clients.
+`syncRate`|Approximate number of times per minute the server should send the current environment data to all clients. For example, a `syncRate` of `2` would sync the time of day with clients approximately every 30 seconds (2 syncs per minute).
 `timeOfDay.dayLengthRealTimeSeconds`|The length of an in-game day in real-world seconds. **Note:** The in-game time scales affect the actual real-world length of the day.
 `timeOfDay.serverWorldStartTime`|The game clock time the server should start with (equivalent to the in-game time slider time, `"12:00"` is noon and `"00:00"` is midnight).
 `timeOfDay.daytimeScale`|The factor at which the day progresses during the daytime.
