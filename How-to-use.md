@@ -4,6 +4,25 @@
 
 1. Copy the contents of [server](https://github.com/EvanMulawski/BeamMP.EnvSync/tree/main/src/server) to `<BeamMP-Server-Root>/Resources/Server`.
 2. Place any required Lua modules in `<BeamMP-Server-Root>/lua`.
+3. Create an `envsync.json` file in `` for configuration. Edit these settings as you see fit.
+
+## envsync.json
+
+Any settings not specified will revert to a default value.
+
+```json
+{
+    "timeOfDay": {
+        "dayLengthRealTimeSeconds": 600,
+        "serverWorldStartTime": "10:00",
+        "daytimeScale": 1,
+        "nighttimeScale": 2,
+        "azimuth": 0,
+        "fixed": false
+    },
+    "syncRate": 30
+}
+```
 
 # Client Mod
 
