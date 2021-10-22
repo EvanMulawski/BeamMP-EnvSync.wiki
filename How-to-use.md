@@ -31,7 +31,7 @@ Setting|Description
 `timeOfDay.serverWorldStartTime`|The game clock time the server should start with (equivalent to the in-game time slider time, `"12:00"` is noon and `"00:00"` is midnight).
 `timeOfDay.daytimeScale`|The factor at which the day progresses during the daytime.
 `timeOfDay.nighttimeScale`|The factor at which the day progresses during the nighttime.
-`timeOfDay.azimuth`|TBD
+`timeOfDay.azimuth`|The horizontal location of the sun in the sky (in degrees). This currently has no effect.
 `timeOfDay.fixed`|If `false`, this will "play" the time settings ("run the clock"). If `true`, the server will always sync the time it started with (the time will not change).
 
 ## Required Lua Modules
