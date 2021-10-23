@@ -46,7 +46,9 @@ Setting|Description
 
 ## Chat Command Examples
 
-Command|Examples
+### `/env set time`
+
+Command|Description
 -|-
 `/env set time 12:00 --play`|Sets the server's time of day to noon and enables time progression. `--play` is equivalent to the `timeOfDay.fixed` option set to `false`.
 `/env set time 18:30 --fixed`|Sets the server's time of day to 6:30 in the evening and disables time progression. `--fixed` is equivalent to the `timeOfDay.fixed` option set to `true`.
