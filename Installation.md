@@ -44,18 +44,6 @@ Setting|Description
 - [rxi/json.lua](https://github.com/rxi/json.lua)
   - `<BeamMP-Server-Root>/lua/json.lua`
 
-## Chat Command Examples
-
-### `/env set time`
-
-Sets the server's time of day and triggers a sync.
-
-Command|Description
--|-
-`/env set time 12:00 --play`|Sets the server's time of day to noon and enables time progression. `--play` is equivalent to the `timeOfDay.fixed` option set to `false`.
-`/env set time 18:30 --fixed`|Sets the server's time of day to 6:30 in the evening and disables time progression. `--fixed` is equivalent to the `timeOfDay.fixed` option set to `true`.
-`/env set time 03:00`|Sets the server's time of day to 3:00 in the morning and uses the current setting for time progression.
-
 # Client Mod
 
 1. Compress (ZIP) the contents of [client/BeamMP.EnvSync](https://github.com/EvanMulawski/BeamMP.EnvSync/tree/main/src/client/BeamMP.EnvSync). ⚠️ Windows built-in command-line compression tools (PowerShell's `Compress-Archive` and `System.IO.Compression.ZipFile`) do not appear to work (BeamMP client mod manager will fail to initialize the mod) - use `tar` (now ships with Windows 10) or via the Windows Explorer UI (Send to > Compressed (zipped) Folder).
