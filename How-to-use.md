@@ -20,7 +20,11 @@ Any settings not specified will revert to a default value.
         "azimuth": 0,
         "fixed": false
     },
-    "syncRate": 2
+    "syncRate": 2,
+    "admins": [
+        "Admin1",
+        "Admin2"
+    ]
 }
 ```
 
@@ -33,11 +37,20 @@ Setting|Description
 `timeOfDay.nighttimeScale`|The factor at which the day progresses during the nighttime.
 `timeOfDay.azimuth`|The horizontal location of the sun in the sky (in degrees). This currently has no effect.
 `timeOfDay.fixed`|If `false`, this will "play" the time settings ("run the clock"). If `true`, the server will always sync the time it started with (the time will not change).
+`admins`|A list of Discord names that will be able to use chat commands to control this plugin.
 
 ## Required Lua Modules
 
 - [rxi/json.lua](https://github.com/rxi/json.lua)
   - `<BeamMP-Server-Root>/lua/json.lua`
+
+## Chat Command Examples
+
+Command|Examples
+-|-
+`/env set time 12:00 --play`|Sets the server's time of day to noon and enables time progression. `--play` is equivalent to the `timeOfDay.fixed` option set to `false`.
+`/env set time 18:30 --fixed`|Sets the server's time of day to 6:30 in the evening and disables time progression. `--fixed` is equivalent to the `timeOfDay.fixed` option set to `true`.
+`/env set time 03:00`|Sets the server's time of day to 3:00 in the morning and uses the current setting for time progression.
 
 # Client Mod
 
