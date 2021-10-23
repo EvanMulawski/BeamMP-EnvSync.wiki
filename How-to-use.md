@@ -48,6 +48,8 @@ Setting|Description
 
 ### `/env set time`
 
+Sets the server's time of day and triggers a sync.
+
 Command|Description
 -|-
 `/env set time 12:00 --play`|Sets the server's time of day to noon and enables time progression. `--play` is equivalent to the `timeOfDay.fixed` option set to `false`.
