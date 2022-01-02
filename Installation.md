@@ -1,5 +1,9 @@
 **Note:** This is experimental and not packaged as a plugin/mod would normally be. Tested with **BeamNG.drive v0.23.5.2**, **BeamMP v4.1.2**, and **BeamMP Server v2.3.3**.
 
+# BeamMP Server 3.0.0
+
+Use the `3.0.0` branch instead of `main`. Tested with **BeamNG.drive v0.24.1.1**, **BeamMP v4.2.3**, and **BeamMP Server v3.0.0 (pre)**.
+
 # Server Plugin
 
 1. Copy the contents of [server](https://github.com/EvanMulawski/BeamMP.EnvSync/tree/main/src/server) to `<BeamMP-Server-Root>/Resources/Server`.
