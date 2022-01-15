@@ -25,10 +25,9 @@ Any settings not specified will revert to a default value.
         "fixed": false
     },
     "syncRate": 2,
-    "admins": [
-        "Admin1",
-        "Admin2"
-    ]
+    "admins": {
+        "X123456": "Admin name (can be any value, only the ID is used)"
+    }
 }
 ```
 
@@ -41,7 +40,7 @@ Setting|Description
 `timeOfDay.nighttimeScale`|The factor at which the day progresses during the nighttime.
 `timeOfDay.azimuth`|The horizontal location of the sun in the sky (in degrees). This currently has no effect.
 `timeOfDay.fixed`|If `false`, this will "play" the time settings ("run the clock"). If `true`, the server will always sync the time it started with (the time will not change).
-`admins`|A list of Discord names that will be able to use chat commands to control this plugin.
+`admins`|A table of BeamMP user ID's that will be able to use chat commands to control this plugin. Only the key is used; the value can be anything (e.g. the player name).
 
 ## Required Lua Modules
 
