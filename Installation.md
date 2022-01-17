@@ -6,7 +6,7 @@ Copy the contents of [server](https://github.com/EvanMulawski/BeamMP-EnvSync/tre
 
 ## Configuration
 
-Copy [envsync.config.lua](https://github.com/EvanMulawski/BeamMP.EnvSync/tree/main/src/envsync.config.lua) to `<BeamMP-Server-Root>`. The options are documented in this file.
+Copy [envsync.config.lua](https://github.com/EvanMulawski/BeamMP.EnvSync/tree/main/envsync.config.lua) to `<BeamMP-Server-Root>`. The options are documented in this file.
 
 # Client Mod
 
