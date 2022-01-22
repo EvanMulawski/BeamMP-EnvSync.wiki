@@ -4,6 +4,8 @@ See [Installation](https://github.com/EvanMulawski/BeamMP.EnvSync/wiki/Installat
 
 ## Chat Commands
 
+ℹ️ Only [configured admins](https://github.com/EvanMulawski/BeamMP-EnvSync/wiki/Installation#admins) can use chat commands.
+
 ### `/env set time`
 
 Sets the server's time of day and triggers a sync.
