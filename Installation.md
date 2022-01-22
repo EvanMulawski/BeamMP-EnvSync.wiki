@@ -14,7 +14,7 @@ Copy `envsync.config.lua` to `<BeamMP-Server-Root>`. The options are documented 
 
 Only admins can run the commands from chat.
 
-If you need to find a BeamMP user ID to configure admins, navigate to the following URL (replace `<your_username>` with the target BeamMP username):
+To locate a BeamMP user ID, navigate to the following URL (replace `<your_username>` with the target BeamMP username):
 
 ```
 https://forum.beammp.com/u/<your_username>.json
