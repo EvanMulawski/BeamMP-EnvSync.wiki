@@ -20,7 +20,7 @@ To locate a BeamMP user ID, navigate to the following URL (replace `<your_userna
 https://forum.beammp.com/u/<your_username>.json
 ```
 
-There will be a `user` field in this response. Locate the `id` field within this `user` field (should be next to your username). If the value is `123456`:
+There will be a `user` field in this response. Locate the `id` field within this `user` field (should be next to the username). If the value is `123456`:
 
 ```lua
 options.admins.beammp_123456 = "this can be any description you want"
