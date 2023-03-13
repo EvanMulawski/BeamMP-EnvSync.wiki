@@ -20,8 +20,12 @@ To locate a BeamMP user ID, navigate to the following URL (replace `<your_userna
 https://forum.beammp.com/u/<your_username>.json
 ```
 
-There will be a `user` field in this response. Locate the `id` field within this `user` field (should be next to the username). If the value is `123456`:
+There will be a `user` field in this response. Locate the `id` field within this `user` field (should be next to the username). If the value is `123456`, update or add a line under the `PERMISSIONS` section:
 
 ```lua
 options.admins.beammp_123456 = "this can be any description you want"
 ```
+
+ℹ️ If the line begins with `--` it is treated as a comment and has no effect; remove the `--` to have a line take effect.
+
+⚠️ Do not modify the initialization lines at the top of the file (e.g. `options.admins = {}`) - only add/update lines under the `PERMISSIONS` section.
